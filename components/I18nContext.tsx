@@ -84,18 +84,23 @@ export function I18nProvider({
   initialLocale?: Locale;
   children: React.ReactNode;
 }) {
-  const pathname = usePathname() || "/";
+  const pathname = usePathname() || (initialLocale === "ur" ? "/ur/" : "/");
   const router = useRouter();
 
-  // Derive active locale deterministically from route prefix or server-seeded initialLocale
+  // Derive active locale deterministically from server-seeded root layout locale or /ur route prefix
   const locale: Locale =
-    pathname === "/ur" || pathname.startsWith("/ur/") ? "ur" : initialLocale;
+    initialLocale === "ur" ||
+    pathname === "/ur" ||
+    pathname.startsWith("/ur/")
+      ? "ur"
+      : "en";
   const isRtl = locale === "ur";
 
   useEffect(() => {
     const html = document.documentElement;
     html.setAttribute("lang", locale);
     html.setAttribute("dir", isRtl ? "rtl" : "ltr");
+    html.setAttribute("translate", "no");
   }, [locale, isRtl]);
 
   const setLocale = (newLocale: Locale) => {

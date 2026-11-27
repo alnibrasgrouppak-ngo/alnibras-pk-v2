@@ -270,6 +270,7 @@ export default function ContactSection() {
                       type="email"
                       id="contact-email"
                       name="email"
+                      dir="ltr"
                       required
                       disabled={isSubmitting}
                       value={formState.email}
@@ -307,6 +308,7 @@ export default function ContactSection() {
                       type="tel"
                       id="contact-phone"
                       name="phone"
+                      dir="ltr"
                       disabled={isSubmitting}
                       value={formState.phone}
                       onChange={handleChange}

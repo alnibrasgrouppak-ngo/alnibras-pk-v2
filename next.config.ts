@@ -15,21 +15,6 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   compress: true,
   poweredByHeader: false,
-  async redirects() {
-    return [
-      {
-        source: "/:path*",
-        has: [
-          {
-            type: "host",
-            value: "www.alnibras.pk",
-          },
-        ],
-        destination: "https://alnibras.pk/:path*",
-        statusCode: 301,
-      },
-    ];
-  },
 };
 
 export default nextConfig;

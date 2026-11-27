@@ -22,8 +22,9 @@ export default function RootShell({
     <html
       lang={locale}
       dir={isUr ? "rtl" : "ltr"}
+      translate="no"
       data-scroll-behavior="smooth"
-      className={`dark h-full antialiased ${fontVariableClasses}`}
+      className={`dark notranslate h-full antialiased ${fontVariableClasses}`}
     >
       <body className="min-h-screen min-h-[100dvh] flex flex-col bg-[#050D1A] text-white font-body selection:bg-[#5A9BD5]/30 selection:text-white">
         <script

@@ -174,7 +174,7 @@ export default function Navbar() {
 
           {/* End Zone: Touch-Safe SSR Language Switcher + Direct Contact Link */}
           <div className="flex items-center justify-end gap-1.5 min-[400px]:gap-3 sm:gap-5 shrink-0">
-            <Link
+            <a
               href={switchLocaleHref}
               onClick={closeMenu}
               hrefLang={locale === "en" ? "ur" : "en"}
@@ -186,7 +186,7 @@ export default function Navbar() {
               }
             >
               {locale === "en" ? "اردو" : "EN"}
-            </Link>
+            </a>
 
             <Link
               href={localizePath("/contact/")}

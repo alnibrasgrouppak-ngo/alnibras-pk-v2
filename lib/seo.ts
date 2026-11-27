@@ -202,6 +202,7 @@ export function buildRootMetadata(locale: SiteLocale): Metadata {
       },
     },
     other: {
+      google: "notranslate",
       "geo.region": "PK-PB",
       "geo.placename": "Lahore",
       "geo.position": "31.5204;74.3587",
