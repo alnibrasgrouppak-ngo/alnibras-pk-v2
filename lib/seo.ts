@@ -196,6 +196,18 @@ export function buildRootMetadata(locale: SiteLocale): Metadata {
     creator: "Faizan Gillani",
     publisher: siteName,
     ...(verification ? { verification } : {}),
+    alternates: {
+      types: {
+        "text/plain": `${BASE_URL}/llms.txt`,
+      },
+    },
+    other: {
+      "geo.region": "PK-PB",
+      "geo.placename": "Lahore",
+      "geo.position": "31.5204;74.3587",
+      ICBM: "31.5204, 74.3587",
+      "msapplication-TileColor": "#050D1A",
+    },
     openGraph: {
       type: "website",
       locale: isUr ? "ur_PK" : "en_US",
@@ -268,6 +280,9 @@ export function buildPageMetadata(
         en: urls.en,
         ur: urls.ur,
         "x-default": urls.xDefault,
+      },
+      types: {
+        "text/plain": `${BASE_URL}/llms.txt`,
       },
     },
     openGraph: {

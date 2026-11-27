@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Script from "next/script";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -24,32 +25,25 @@ export default function RootShell({
       data-scroll-behavior="smooth"
       className={`dark h-full antialiased ${fontVariableClasses}`}
     >
-      <head>
-        <meta name="geo.region" content="PK-PB" />
-        <meta name="geo.placename" content="Lahore" />
-        <meta name="geo.position" content="31.5204;74.3587" />
-        <meta name="ICBM" content="31.5204, 74.3587" />
-        <meta name="theme-color" content="#050D1A" />
-        <meta name="msapplication-TileColor" content="#050D1A" />
-        <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt Canonical Brief" />
+      <body className="min-h-screen min-h-[100dvh] flex flex-col bg-[#050D1A] text-white font-body selection:bg-[#5A9BD5]/30 selection:text-white">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(rootGraph) }}
         />
-      </head>
-      <body className="min-h-screen min-h-[100dvh] flex flex-col bg-[#050D1A] text-white font-body selection:bg-[#5A9BD5]/30 selection:text-white">
         <a href="#main-content" className="skip-link">
           {isUr ? "مرکزی مواد پر جائیں" : "Skip to main content"}
         </a>
-        <I18nProvider initialLocale={locale}>
-          <ThemeProvider>
-            <Navbar />
-            <main id="main-content" className="flex-grow">
-              {children}
-            </main>
-            <Footer />
-          </ThemeProvider>
-        </I18nProvider>
+        <Suspense fallback={null}>
+          <I18nProvider initialLocale={locale}>
+            <ThemeProvider>
+              <Navbar />
+              <main id="main-content" className="flex-grow">
+                {children}
+              </main>
+              <Footer />
+            </ThemeProvider>
+          </I18nProvider>
+        </Suspense>
         {process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID &&
           !process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID.includes("XXXX") && (
             <>
