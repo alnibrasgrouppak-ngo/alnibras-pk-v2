@@ -1,0 +1,696 @@
+{
+  "navbar": {
+    "title": "Al Nibras Group",
+    "shortBrand": "Al Nibras",
+    "menu": "Menu",
+    "close": "Close",
+    "home": "Home",
+    "about": "About",
+    "verticals": "Verticals",
+    "capabilities": "Capabilities",
+    "finance": "Finance",
+    "skills": "Skills",
+    "insights": "Insights",
+    "contact": "Contact",
+    "join": "Join Mission",
+    "drawerHome": "Home",
+    "drawerAbout": "About & Manifesto",
+    "drawerVerticals": "Our Verticals",
+    "drawerFinance": "Finance & Academy",
+    "drawerSkills": "Skills & Tech",
+    "drawerBlog": "Product Briefs",
+    "drawerSitemap": "Website Map",
+    "drawerContact": "Contact Us",
+    "toggleAria": "Toggle navigation menu",
+    "primaryNavAria": "Primary navigation",
+    "fullDirAria": "Full navigation directory",
+    "switchToUrAria": "Switch to Urdu",
+    "switchToEnAria": "Switch to English"
+  },
+  "footer": {
+    "desc": "Building Pakistan's structured school-to-business social enterprise ecosystem connecting foundational education, family financial literacy, and practical youth skills.",
+    "navTitle": "Ecosystem Navigation",
+    "connectTitle": "Insights & Connect",
+    "hqTitle": "Headquarters",
+    "hqCity": "Lahore, Punjab, Pakistan",
+    "hqPilotNote": "Pilot-Stage Social Enterprise, Lahore",
+    "hqFounder": "Founder: Faizan Gillani",
+    "homeHub": "Home Hub",
+    "founderVision": "Founder & Vision",
+    "operationalVerticals": "Operational Verticals",
+    "groupCapabilities": "Group Capabilities",
+    "financeApp": "Al Nibras Finance & Academy",
+    "websiteMap": "Website Map",
+    "editorialInsights": "Product Briefs",
+    "connectStrategically": "Connect Strategically",
+    "liveFinanceAlpha": "Live Finance Preview",
+    "rights": "© 2026 Al Nibras Group. Lahore, Pakistan. All Rights Reserved.",
+    "sitemap": "Sitemap",
+    "faq": "FAQ",
+    "privacy": "Contact & Governance"
+  },
+  "common": {
+    "headquarters": "Headquartered in Lahore, Pakistan",
+    "skipToMain": "Skip to main content"
+  },
+  "home": {
+    "kicker": "AL NIBRAS GROUP · LAHORE, PAKISTAN",
+    "tagline": "Social Enterprise Ecosystem",
+    "headline": "Pakistan's School-to-Business Ecosystem",
+    "heroLine1": "BUILDING PAKISTAN'S",
+    "heroAccent": "LEARNING",
+    "heroLine2": "ECOSYSTEM",
+    "heroSub": "SCHOOL COLLABORATION · FAMILY FINANCIAL LEARNING · DIGITAL ENTERPRISE",
+    "sub": "We are connecting foundational schooling, parent-supervised family financial literacy, and practical digital skills in Lahore.",
+    "ctaJoin": "Join The Pilot",
+    "ctaExplore": "Explore Ecosystem",
+    "scroll": "Scroll",
+    "stat1": "Interconnected operational verticals spanning education, finance learning, and tech",
+    "stat2": "Structured school-to-enterprise closed-loop architecture stages",
+    "stat3": "Bilingual English and Urdu experience designed for Pakistani families",
+    "ecoKicker": "01 · Identity & Mission",
+    "ecoBig1": "WHO",
+    "ecoBig2": "ARE",
+    "ecoBig3": "WE",
+    "ecoWatermark": "ABOUT",
+    "ecoCardLoc": "LAHORE · PK",
+    "ecoCardBadge": "PILOT ECOSYSTEM",
+    "ecoCardTitle": "Closed-Loop Architecture",
+    "ecoCardDesc": "Connecting Mustafai School collaboration, family financial literacy, and mentored digital capability in Lahore.",
+    "ecoTitle": "The Closed-Loop Ecosystem",
+    "ecoBody": "Al Nibras Group is a Lahore-based pilot-stage social enterprise building structured pathways from foundational schooling to parent-supervised financial learning and mentored technical skills — keeping NGO records strictly ring-fenced from commercial tracks.",
+    "ecoCta": "Read Our Story",
+    "ecoPrincipleLabel": "Decision Principle",
+    "ecoPrincipleText": "Prove repeated, measurable utility for Pakistani families and learners during our 2026 pilot window before expanding scope.",
+    "ecoStagePrefix": "STAGE",
+    "ecoSub": "How Al Nibras Group connects foundational learning, family financial literacy, and practical digital skills.",
+    "flow": {
+      "s1": {
+        "title": "1. School",
+        "desc": "Mustafai School System delivers foundational primary education and modern digital literacy orientation."
+      },
+      "s2": {
+        "title": "2. Finance Learning",
+        "desc": "Families practice budgeting and saving through our parent-supervised simulated learning ledger."
+      },
+      "s3": {
+        "title": "3. Business",
+        "desc": "Student Operators Program trains senior learners in mentored technical execution workflows."
+      },
+      "s4": {
+        "title": "4. Reinvestment",
+        "desc": "Sustainable enterprise operations are structured to support and expand the learning ecosystem."
+      }
+    },
+    "verticalsWatermark": "VERTICALS",
+    "verticalsKicker": "02 · Ecosystem Architecture",
+    "verticalsTitle": "OUR VERTICALS",
+    "verticalsSub": "Six interconnected tracks engineered to bridge foundational education, family financial learning, and applied digital enterprise in Pakistan.",
+    "verticalsInspect": "Inspect",
+    "verticalsExploreAll": "Explore All Verticals",
+    "verticalTiles": {
+      "finance": {
+        "label": "FINANCE & ACADEMY",
+        "tag": "Family Financial Learning Platform",
+        "summary": "Parent-supervised Simulated Learning Ledger and Reviewed Islamic Finance Learning modules in English and Urdu — zero real-money custody during the pilot."
+      },
+      "lms": {
+        "label": "ANG AI EDU",
+        "tag": "General Digital Skills LMS",
+        "summary": "A separate learning management track for students and adults covering structured lessons, deterministic quizzes, and verifiable completion standards."
+      },
+      "ai": {
+        "label": "NIBRAS AI",
+        "tag": "Governed Human-Centered AI",
+        "summary": "Shared Curiosity Engine and reflection prompts providing age-appropriate, reviewed explanations while keeping parents and teachers in the lead."
+      },
+      "school": {
+        "label": "MUSTAFAI SCHOOL PILOT",
+        "tag": "Consent-Based Classroom Track",
+        "summary": "Foundational primary learning paired with digital orientation in Lahore, with NGO school records and charitable funds strictly ring-fenced."
+      },
+      "agency": {
+        "label": "DIGITAL AGENCY",
+        "tag": "Web Engineering & Automation",
+        "summary": "Mentored Next.js, TypeScript, technical SEO, and workflow automation tracks connecting practical skills to sustainable digital operations."
+      },
+      "entrepreneurship": {
+        "label": "STUDENT ENTREPRENEURSHIP",
+        "tag": "Service-First Youth Pipelines",
+        "summary": "Collaborative, team-based projects teaching senior learners that revenue sustains work while meaningful service defines the mission."
+      }
+    },
+    "capabilityList": {
+      "c1": {
+        "title": "Family Financial Learning & Simulated Ledger",
+        "detail": "Age-banded (7–17) budgeting, 1/3 Islamic saving/Sadaqah practice, and guardian approval flows."
+      },
+      "c2": {
+        "title": "Structured AI & Digital Skills Curriculum",
+        "detail": "Separate LMS track (ANG AI Edu) with focused modules, practical projects, and clear resume state."
+      },
+      "c3": {
+        "title": "Consent-Based School & Community Pilots",
+        "detail": "Hyperlocal Lahore rollout with Mustafai School collaboration and transparent governance boundaries."
+      },
+      "c4": {
+        "title": "Full-Stack Web & Workflow Automation",
+        "detail": "Next.js App Router engineering, bilingual LTR/RTL architecture, and automated CRM pipelines."
+      },
+      "c5": {
+        "title": "Humility-First AI Guidance & Parent Coach",
+        "detail": "Age-appropriate explanations paired with reflection prompts so families and mentors remain primary decision-makers."
+      }
+    },
+    "platforms": {
+      "watermark": "PLATFORMS",
+      "kicker": "03 · Active Workstreams",
+      "title": "PLATFORMS & PILOTS",
+      "sub": "Purpose-built products and educational pilots designed for Pakistani families, schools, and adult learners.",
+      "p1Kicker": "Family Financial Learning Platform · Simulated Ledger",
+      "p1Title": "Al Nibras Finance & Academy",
+      "p1Desc": "Parent-supervised budgeting, 1/3 Islamic saving practice, and a non-cash Simulated Learning Ledger designed for ages 7–17 in English and Urdu.",
+      "p1Cta": "Open Interactive Preview",
+      "p2Kicker": "Digital Skills LMS Track",
+      "p2Title": "ANG AI Edu & Operators",
+      "p2Desc": "Separate general AI literacy, web engineering, and workflow automation learning track with deterministic quizzes and mentored project execution.",
+      "p2Cta": "View Capabilities",
+      "p3Kicker": "Educational Philosophy",
+      "p3Title": "11-Point Manifesto & Solutions",
+      "p3Desc": "Eleven systemic gaps in conventional schooling paired with humility-first AI, Islamic 1/3 budgeting, and community-rooted solutions.",
+      "p3Cta": "Read 11-Point Framework",
+      "p4Kicker": "NGO & Classroom Pilot",
+      "p4Title": "Mustafai School Collaboration",
+      "p4Desc": "Consent-based primary education and early digital literacy sessions in Lahore with ring-fenced records.",
+      "p5Kicker": "Full Ecosystem Directory",
+      "p5Cta": "EXPLORE ALL",
+      "p5Map": "View Website Map"
+    },
+    "impactWatermark": "PILOT",
+    "impactKicker": "04 · Verified Pilot Scope",
+    "impactTitle": "SYSTEMIC CHALLENGES ADDRESSED",
+    "impactSub": "Every product track in our 90-day pilot window is measured against real learning outcomes and strict governance boundaries — never unverified vanity metrics.",
+    "milestonesStrip": {
+      "m1Figure": "11",
+      "m1Label": "SYSTEMIC CHALLENGES ADDRESSED",
+      "m1Detail": "Structured classroom, family financial learning, and humility-first AI responses.",
+      "m2Figure": "90-DAY",
+      "m2Label": "FAMILY & LEARNER PILOT",
+      "m2Detail": "Focused Lahore validation window proving repeated utility before scaling scope.",
+      "m3Figure": "03",
+      "m3Label": "CORE VERTICALS",
+      "m3Detail": "Education collaboration, Family Financial Learning, and Technology skills tracks.",
+      "m4Figure": "EN / UR",
+      "m4Label": "BILINGUAL ARCHITECTURE",
+      "m4Detail": "Accessible English and Urdu interfaces built for Pakistani families and educators."
+    },
+    "partnersKicker": "Pilot Program & Early Partner Inquiries",
+    "partnersTitle": "Built for Families & Schools in Pakistan",
+    "partnersSub": "We are currently onboarding early pilot families, schools, and educators in Lahore rather than listing unverified institutional endorsements.",
+    "partnersCta": "Inquire About The Pilot",
+    "pilotTracks": {
+      "t1Title": "Families & Parents",
+      "t1Desc": "Participate in the Al Nibras Finance & Academy pilot to explore parent-supervised financial literacy lessons and the Simulated Learning Ledger in English and Urdu.",
+      "t2Title": "Schools & Educators",
+      "t2Desc": "Collaborate on consent-based classroom pilots, structured digital fluency workshops, and curriculum feedback with strictly ring-fenced school records.",
+      "t3Title": "Mentors & Early Partners",
+      "t3Desc": "Contribute technical mentorship, educational review, or early institutional collaboration as we validate pilot outcomes in Lahore."
+    },
+    "testimonialKicker": "Pilot-Stage Operating Principle",
+    "testimonial": "Our focus in this pilot phase is simple: prove genuine, repeated value for Pakistani families and learners before scaling.",
+    "testimonialAuthor": "Al Nibras Group · Lahore, Pakistan",
+    "faqKicker": "Common Questions",
+    "faqTitle": "Frequently Asked Questions",
+    "faqSub": "Clear answers about Al Nibras Group, our pilot scope, and our ecosystem architecture.",
+    "faqQ1": "What is Al Nibras Group?",
+    "faqA1": "Al Nibras Group is a Lahore-based pilot-stage social enterprise ecosystem. We connect foundational schooling (Mustafai School System), family financial literacy (Al Nibras Finance & Academy), and mentored technical training (Student Operators Program).",
+    "faqQ2": "How does the Al Nibras ecosystem work?",
+    "faqA2": "Our ecosystem operates in 4 stages: 1) Mustafai Schools deliver primary education and digital literacy, 2) Families practice budgeting and saving via our simulated financial learning platform, 3) Student Operators Program trains senior youth in supervised technical delivery, 4) Sustainable enterprise operations support long-term educational expansion.",
+    "faqQ3": "How does Al Nibras Finance handle money during the pilot?",
+    "faqA3": "Al Nibras Finance & Academy is an educational Islamic financial literacy platform featuring a parent-supervised simulated learning ledger. During the pilot phase, it does not operate as a bank or hold real-money deposits.",
+    "faqQ4": "Where is Al Nibras Group based?",
+    "faqA4": "Al Nibras Group is a pilot-stage social enterprise based in Lahore, Punjab, Pakistan.",
+    "faqQ5": "How can I partner with or support Al Nibras?",
+    "faqA5": "You can participate in our family or learner pilots, mentor students, or discuss institutional collaboration. Contact us via the form below or email info@alnibras.pk.",
+    "ctaKicker": "Partner & Collaborate",
+    "ctaTitle2": "Be Part of Pakistan's Future",
+    "ctaSub2": "Join us in building practical education, family financial literacy, and youth enterprise readiness.",
+    "ctaBtnPartner": "Partner With Us",
+    "ctaBtnMap": "Website Map"
+  },
+  "about": {
+    "watermark": "ABOUT",
+    "kicker": "About Al Nibras Group",
+    "heroTitle": "Our DNA & Vision",
+    "heroSub": "Building practical, transparent systems that connect foundational learning with family financial literacy and real digital skills.",
+    "originKicker": "Origin & Conviction",
+    "storyTitle": "The Founder's Story",
+    "founderName": "Faizan Gillani",
+    "founderRole": "Founder · Al Nibras Group",
+    "founderCity": "Lahore, PK",
+    "storyP1": "Faizan Gillani initiated Al Nibras Group in Lahore with a clear conviction: short-term aid cycles alone do not build lasting financial readiness or practical digital skills for youth in Pakistan.",
+    "storyP2": "By connecting primary schooling collaboration, a parent-supervised family financial literacy pilot, and mentored student technology tracks, Al Nibras Group is building a grounded, testable pathway from learning to capability.",
+    "factLocLabel": "Location",
+    "factLocVal": "Lahore, Punjab",
+    "factStageLabel": "Current Stage",
+    "factStageVal": "2026 Pilot Phase",
+    "factLangLabel": "Languages",
+    "factLangVal": "English & Urdu",
+    "roadmapKicker": "Development Roadmap",
+    "timelineTitle": "Ecosystem Development Stages",
+    "timelineSub": "Our staged approach to validating real learning and family utility before expanding scope.",
+    "trackPrefix": "Track",
+    "milestones": {
+      "m1": {
+        "year": "Stage 01",
+        "title": "Blueprint Architecture",
+        "desc": "Faizan Gillani conceptualized a closed-loop education and enterprise model designed to reduce long-term reliance on short-term charity cycles."
+      },
+      "m2": {
+        "year": "Stage 02",
+        "title": "Mustafai School Collaboration",
+        "desc": "Structured foundational primary learning and early digital literacy orientation through consent-based school collaboration in Lahore."
+      },
+      "m3": {
+        "year": "Stage 03",
+        "title": "Al Nibras Finance & Academy Pilot",
+        "desc": "Built a bilingual English and Urdu family financial literacy pilot featuring a parent-supervised simulated learning ledger with zero real-money custody."
+      },
+      "m4": {
+        "year": "Stage 04",
+        "title": "ANG AI Edu & Student Operators",
+        "desc": "Developing a separate digital skills LMS track and mentored technical workflows where learners practice real web engineering and automation."
+      }
+    },
+    "quoteUrdu": "ہمیں تعلیم کو درست کرنے کے لیے خیرات کی ضرورت نہیں ہے؛ ہمیں ایک ایسے خود کفیل نظام کی ضرورت ہے جہاں ہمارے نوجوان خود کمانا، بچانا اور اپنے مستقبل میں سرمایہ کاری کرنا سیکھیں۔",
+    "quoteEnglish": "We do not need charity alone to strengthen education; we need practical, self-sustaining systems where young people learn to budget, build skills, and invest in their own future.",
+    "quoteAuthor": "— Al Nibras Group, Lahore",
+    "manifesto": {
+      "watermark": "MANIFESTO",
+      "ecoPhilosophy": "Ecosystem Philosophy",
+      "headingMain": "11 Systemic Educational Hallucinations",
+      "headingAccent": "Al Nibras Solutions",
+      "sub": "Eleven recurring gaps in conventional schooling paired with the compliance-safe classroom, Family Financial Learning Platform, and human-centered AI principles guiding our Lahore pilot.",
+      "filterAria": "Filter framework items by vertical",
+      "filterAll": "All (11)",
+      "tagLabels": {
+        "Finance & Academy": "Finance & Academy",
+        "Education": "Education",
+        "NGO": "NGO",
+        "Nibras AI": "Nibras AI",
+        "Parent Coach": "Parent Coach",
+        "Islamic Finance": "Islamic Finance",
+        "Islamic Values": "Islamic Values",
+        "AI Ethics": "AI Ethics"
+      },
+      "itemPrefix": "Systemic Challenge",
+      "problemLabel": "Systemic Hallucination",
+      "solutionLabel": "Al Nibras Solution",
+      "complianceNote": "Pilot Disclosure: Al Nibras Finance & Academy is a Family Financial Learning Platform featuring a parent-supervised Simulated Learning Ledger and Reviewed Islamic Finance Learning modules. It does not operate as a bank or hold real-money deposits during the pilot.",
+      "items": {
+        "m1": {
+          "problemTitle": "Punishing Curiosity, Rewarding Rote Memorization",
+          "problemText": "Conventional classrooms often award marks strictly for memorized answers while treating student questions as a disruption, gradually discouraging natural curiosity and independent reasoning.",
+          "problemUrdu": "روایتی نظام میں سوال پوچھنے کی حوصلہ شکنی ہوتی ہے اور صرف رٹا لگانے کو انعام دیا جاتا ہے۔",
+          "solutionTitle": "Curiosity Engine",
+          "solutionText": "Daily age-appropriate AI questions that reward asking \"why\" and independent thinking alongside reviewed explanations.",
+          "solutionUrdu": "روزانہ عمر کے مطابق AI سوالات جو 'کیوں' پوچھنے، آزادانہ سوچ اور مستند وضاحت کے ساتھ سیکھنے کی حوصلہ افزائی کرتے ہیں۔",
+          "tags": ["Finance & Academy", "Nibras AI"],
+          "principleNote": "Guiding Principle: Reward asking \"why\" alongside clear, reviewed explanations."
+        },
+        "m2": {
+          "problemTitle": "Equating Schooling Alone with Learning",
+          "problemText": "Treating classroom attendance as the only place learning occurs leaves families disconnected from daily practice and places unrealistic expectations on schools acting in isolation.",
+          "problemUrdu": "صرف اسکول کی عمارت کو مکمل تعلیم سمجھنا گھر اور روزمرہ عملی مشق کے کردار کو نظرانداز کر دیتا ہے۔",
+          "solutionTitle": "Home + School + App Ecosystem",
+          "solutionText": "Combining structured school modules (Mustafai School pilot), daily app practice, and practical Parent Coach guidance.",
+          "solutionUrdu": "گھر، اسکول اور ایپ کا مشترکہ نظام: مصطفائی اسکول پائلٹ، روزانہ ایپ مشق اور والدین کے لیے عملی رہنمائی۔",
+          "tags": ["NGO", "Education", "Finance & Academy"],
+          "principleNote": "Guiding Principle: Meaningful learning connects the classroom, home, and daily practice."
+        },
+        "m3": {
+          "problemTitle": "Neglecting Financial Habits in the First 10 Years",
+          "problemText": "Foundational habits around choices, saving, and responsibility take shape early in childhood, yet practical financial literacy is rarely introduced until adulthood.",
+          "problemUrdu": "بچپن کے ابتدائی سالوں میں مالی عادات اور ذمہ داری کی تربیت نہ ہونے سے عملی سمجھ بوجھ کا خلا رہ جاتا ہے۔",
+          "solutionTitle": "Early Financial Literacy (Ages 7–17)",
+          "solutionText": "Age-banded, parent-supervised learning modules and a Simulated Learning Ledger for pocket-money practice to build healthy habits early.",
+          "solutionUrdu": "سات سے سترہ سال کے بچوں کے لیے والدین کی نگرانی میں تعلیمی اسباق اور نقلی تعلیمی لیجر کے ذریعے محفوظ مالی مشق۔",
+          "tags": ["Finance & Academy", "Parent Coach"],
+          "principleNote": "Guiding Principle: Family Financial Learning Platform with a Simulated Learning Ledger — zero real-money custody."
+        },
+        "m4": {
+          "problemTitle": "Consumption-Driven Habits",
+          "problemText": "Everyday media and social pressure train young people to equate spending with happiness, leaving little room for mindful budgeting, saving, or generosity.",
+          "problemUrdu": "صارفیت پر مبنی ماحول نوجوانوں میں بچت اور خدمت کے بجائے محض خریداری کی عادت کو فروغ دیتا ہے۔",
+          "solutionTitle": "The Islamic 1/3 Framework",
+          "solutionText": "Teaching children to divide simulated allowances across personal needs, charity (Sadaqah), and goal-based saving through Reviewed Islamic Finance Learning.",
+          "solutionUrdu": "اسلامی ایک تہائی اصول: بچوں کو نقلی جیب خرچ کو ذاتی ضرورت، صدقہ اور ہدف پر مبنی بچت میں تقسیم کرنا سکھانا۔",
+          "tags": ["Finance & Academy", "Islamic Finance"],
+          "principleNote": "Guiding Principle: Reviewed Islamic Finance Learning built around balance, Sadaqah, and goal-based saving."
+        },
+        "m5": {
+          "problemTitle": "Hyper-Individualism Over Community",
+          "problemText": "Focusing exclusively on individual class rankings discourages collaboration and leaves students unprepared for team-based work and community responsibility.",
+          "problemUrdu": "صرف انفرادی پوزیشن کی دوڑ باہمی تعاون، ٹیم ورک اور سماجی ذمہ داری کے جذبے کو کمزور کرتی ہے۔",
+          "solutionTitle": "Community & Peer-Learning Model",
+          "solutionText": "Rewarding teamwork, helping peers learn, and collaborative student entrepreneurship rather than isolated rank-chasing.",
+          "solutionUrdu": "باہمی تعاون، ہم جماعتوں کی مدد اور مشترکہ طلباء انٹرپرینیورشپ کو انفرادی مقابلے پر ترجیح دینا۔",
+          "tags": ["NGO", "Finance & Academy"],
+          "principleNote": "Guiding Principle: Progress grows stronger when students lift their peers along with them."
+        },
+        "m6": {
+          "problemTitle": "Siloed Subjects Without Real-World Context",
+          "problemText": "Teaching mathematics, ethics, science, and practical problem-solving in disconnected boxes makes it difficult for students to apply classroom knowledge to real life.",
+          "problemUrdu": "مضامین کو الگ الگ خانوں میں پڑھانے سے طلباء علم کو عملی زندگی کے مسائل سے جوڑ نہیں پاتے۔",
+          "solutionTitle": "Interdisciplinary Learning",
+          "solutionText": "Connecting math (budgeting), Islamic ethics (Zakat/Halal concepts), environmental responsibility, and practical entrepreneurship in unified lessons.",
+          "solutionUrdu": "ریاضی (بجٹ سازی)، اسلامی اخلاقیات (زکوٰۃ و حلال)، ماحولیاتی ذمہ داری اور عملی کاروبار کو یکجا اسباق میں جوڑنا۔",
+          "tags": ["Education", "Finance & Academy"],
+          "principleNote": "Guiding Principle: Real-world literacy weaves numeracy, ethics, stewardship, and enterprise together."
+        },
+        "m7": {
+          "problemTitle": "Overconfidence Without Humility",
+          "problemText": "Systems that reward sounding certain over staying open to correction breed overconfidence rather than thoughtful inquiry and ethical growth.",
+          "problemUrdu": "عاجزی اور تحقیق کے بغیر محض ظاہری اعتماد سکھانا سیکھنے کی جستجو اور اخلاقی نشوونما کو متاثر کرتا ہے۔",
+          "solutionTitle": "Humility-First AI & Learning Design",
+          "solutionText": "Nibras AI offers clear, age-appropriate, reviewed explanations while prompting follow-up reflection (\"what else could we consider?\") to cultivate tawadu (humility) and lifelong learning.",
+          "solutionUrdu": "نبراس AI واضح اور عمر کے مطابق مستند وضاحت فراہم کرتا ہے اور ساتھ ہی مزید غور و فکر کے سوالات پوچھ کر تواضع اور مسلسل سیکھنے کی عادت پروان چڑھاتا ہے۔",
+          "tags": ["Nibras AI", "Islamic Values"],
+          "principleNote": "Guiding Principle: Clear explanations paired with reflection cultivate critical thinking and tawadu (humility)."
+        },
+        "m8": {
+          "problemTitle": "Disconnecting Growth from Local Roots",
+          "problemText": "Models that define success strictly as leaving one's community behind erode local social capital instead of strengthening neighborhoods from within.",
+          "problemUrdu": "ترقی کو صرف اپنے ماحول اور کمیونٹی سے کٹ جانے سے جوڑنا مقامی سماجی ڈھانچے کو کمزور کر دیتا ہے۔",
+          "solutionTitle": "Community-Rooted Pilot Model",
+          "solutionText": "Starting hyperlocal in Lahore with schools and families, building strong community roots before scaling nationwide.",
+          "solutionUrdu": "لاہور میں اسکولوں اور خاندانوں کے ساتھ مقامی سطح پر آغاز اور مضبوط جڑیں قائم کرنے کے بعد ملک گیر توسیع۔",
+          "tags": ["NGO", "Education"],
+          "principleNote": "Guiding Principle: Prove grounded community value locally in Lahore before scaling."
+        },
+        "m9": {
+          "problemTitle": "Treating Technology as a Replacement for Humans",
+          "problemText": "Expecting software or AI alone to fix education sidelines the irreplaceable role of caring parents, teachers, and human mentorship.",
+          "problemUrdu": "ٹیکنالوجی یا AI کو انسانوں کا متبادل سمجھنا والدین اور اساتذہ کے بنیادی تربیتی کردار کو پس پشت ڈال دیتا ہے۔",
+          "solutionTitle": "Human-Centered AI",
+          "solutionText": "AI assists with prompts, summaries, and practice, while parents and teachers remain the primary decision-makers and mentors.",
+          "solutionUrdu": "AI سوالات، خلاصوں اور مشق میں معاونت کرتا ہے، جبکہ اصل رہنمائی اور فیصلہ سازی والدین اور اساتذہ کے ہاتھ میں رہتی ہے۔",
+          "tags": ["Nibras AI", "AI Ethics"],
+          "principleNote": "Guiding Principle: AI supports practice; parents and educators lead human mentorship."
+        },
+        "m10": {
+          "problemTitle": "\"Expert\" Arrogance Over Continuous Learning",
+          "problemText": "Rigid labels that divide rooms into infallible \"experts\" and passive listeners discourage honest questions and block lifelong skill development.",
+          "problemUrdu": "خود کو مکمل ماہر سمجھنے کا رویہ کھلے سوالات اور زندگی بھر سیکھنے کے عمل میں رکاوٹ بنتا ہے۔",
+          "solutionTitle": "Certified Learner Culture",
+          "solutionText": "Workshops and learning tracks emphasize continuous growth (\"Al Nibras Certified Learner\") where mentors and students learn together.",
+          "solutionUrdu": "ورکشاپس اور تعلیمی ٹریکس میں مسلسل ترقی ('النبراس سرٹیفائیڈ لرنر') کو فروغ دیا جاتا ہے جہاں مینٹرز اور طلباء مل کر سیکھتے ہیں۔",
+          "tags": ["NGO", "Education"],
+          "principleNote": "Guiding Principle: Everyone in the room remains an active, accountable learner."
+        },
+        "m11": {
+          "problemTitle": "Measuring Human Worth Only by Salary",
+          "problemText": "Reducing education and personal dignity purely to a paycheck narrows ambition and crowds out purpose, craftsmanship, and service to others.",
+          "problemUrdu": "انسان کی قدر کو صرف تنخواہ سے ناپنا مقصدِ حیات اور خدمتِ خلق کے جذبے کو محدود کر دیتا ہے۔",
+          "solutionTitle": "Service-First Entrepreneurship",
+          "solutionText": "Teaching students that revenue is a tool for sustainability, while the core mission is meaningful service to family and community.",
+          "solutionUrdu": "طلباء کو یہ سکھانا کہ آمدنی پائیداری کا ذریعہ ہے، جبکہ اصل مقصد خاندان اور کمیونٹی کی بامعنی خدمت ہے۔",
+          "tags": ["NGO", "Finance & Academy"],
+          "principleNote": "Guiding Principle: Revenue sustains the work; service to family and community defines the mission."
+        }
+      }
+    }
+  },
+  "verticals": {
+    "watermark": "VERTICALS",
+    "kicker": "Ecosystem Architecture",
+    "heroTitle": "The Three Pillars",
+    "heroSub": "Three interconnected verticals designed to bridge foundational learning, family financial literacy, and applied technical capability.",
+    "pillarPrefix": "Pillar",
+    "pillars": {
+      "p1": {
+        "title": "Al Nibras Education",
+        "tagline": "Mustafai School System Alignment",
+        "desc": "Operating in collaboration with the Mustafai School System, this pillar pairs core primary schooling with structured logic training and hands-on digital literacy.",
+        "b1": "Structured logic and foundational literacy curriculum",
+        "b2": "Hands-on digital device operations labs",
+        "b3": "Character development and practical work ethics",
+        "linkText": "Explore Our Philosophy"
+      },
+      "p2": {
+        "title": "Al Nibras Finance",
+        "tagline": "Family Islamic Financial Learning",
+        "desc": "Our parent-supervised Islamic financial literacy platform turns everyday economic concepts into guided practice. Through an explicit simulated learning ledger and reviewed modules, children practice budgeting and saving safely without real-money risk.",
+        "b1": "Interest-free, Islamic finance learning principles",
+        "b2": "Simulated learning ledger with parent approval workflows",
+        "b3": "Bilingual Urdu and English curriculum designed for families",
+        "linkText": "Explore Finance Pilot"
+      },
+      "p3": {
+        "title": "Al Nibras Technology",
+        "tagline": "Student Operators Program",
+        "desc": "Through our mentored Student Operators Program, senior candidates join structured internal digital tracks where they practice real-world web engineering, automation, and operational workflows.",
+        "b1": "Supervised digital management workflows (Web engineering, automation, data ops)",
+        "b2": "Structured pathway connecting technical skills to sustainable operations",
+        "b3": "Direct mentorship matching with experienced technology operators",
+        "linkText": "View Technical Capabilities"
+      }
+    }
+  },
+  "finance": {
+    "watermark": "FINANCE",
+    "halalBadge": "Family Islamic Financial Learning · Pilot Stage",
+    "heroTitle": "Family Financial Learning Platform",
+    "heroSub": "Al Nibras Finance & Academy helps children and parents in Pakistan practice budgeting, savings habits, and Islamic financial literacy through a simulated learning ledger.",
+    "disclosureTitle": "Pilot Disclosure:",
+    "disclosureBody": "Al Nibras Finance is an educational platform with a simulated learning ledger for family practice. It is not a bank, does not hold real-money deposits, and does not provide payment or investment custody services during the pilot.",
+    "ctaAlpha": "Open Pilot Preview",
+    "ctaDemo": "Join Family Pilot",
+    "featuresKicker": "Design Principles",
+    "featuresTitle": "Built for Practical Financial Literacy",
+    "featuresSub": "Structured around family accountability, transparent simulated exercises, and bilingual learning in English and Urdu.",
+    "mockup": {
+      "sampleBadge": "SAMPLE UI",
+      "previewBadge": "Simulated Preview",
+      "title": "Al Nibras Academy · Sample UI",
+      "walletLabel": "Sample UI · Simulated Learning Ledger",
+      "status": "Simulation Only · Not Real Money · Not a Bank",
+      "questTitle": "Sample Quests (Non-Cash)",
+      "quest1": "Sample: Complete Logic Block",
+      "quest2": "Sample: Weekly Savings Habit",
+      "quest3": "Sample: Peer Learning Check-In",
+      "reset": "Reset",
+      "tapSimulate": "Sample UI preview: tap any item above to test non-cash simulated learning points. Not real currency.",
+      "currency": "Sample Pts",
+      "ptsShort": "pts",
+      "rewardPrefix": "+"
+    },
+    "featuresList": {
+      "f1": {
+        "title": "Guided Learning Quests",
+        "desc": "Learners complete age-appropriate financial literacy modules and earn non-cash simulated learning points approved by parents."
+      },
+      "f2": {
+        "title": "Interest-Free Educational Framework",
+        "desc": "Designed around reviewed Islamic finance fundamentals—covering needs vs. wants, budgeting, saving, and charitable giving without debt or interest."
+      },
+      "f3": {
+        "title": "Parent-Supervised Guardrails",
+        "desc": "Guardian-first onboarding, timestamped parent approvals, and child-safe data boundaries keep families fully in control."
+      }
+    }
+  },
+  "skills": {
+    "watermark": "SKILLS",
+    "badge": "Operational Capabilities",
+    "heroTitle": "Our Core Competencies",
+    "heroSub": "Technical foundations, workflow automation, and product design capabilities cultivated across the Al Nibras Group ecosystem and Student Operators tracks.",
+    "gridBadge": "Capability Matrix",
+    "gridTitle": "Operational Strengths",
+    "gridSub": "Pairing modern software engineering with practical marketing operations and educational product design.",
+    "ctaKicker": "Collaborate",
+    "ctaTitle": "Align With Our Operational Infrastructure",
+    "ctaSub": "We welcome educators, technical mentors, and institutional partners interested in collaborating on pilot training cohorts.",
+    "ctaBtn": "Initiate Operational Connection",
+    "verticalLabel": "Track",
+    "coreDisciplines": "Core Disciplines",
+    "ecosystemFrameworks": "Ecosystem Tools",
+    "categories": {
+      "c1": {
+        "title": "Digital Marketing & Workflow Automation",
+        "desc": "Designing structured cloud workflows that automate lead capture, CRM updates, and operational reporting.",
+        "skills": {
+          "s1": "Automated Customer Pipelines & Lead Capture",
+          "s2": "Multi-Source API Synchronizations",
+          "s3": "AI-Assisted Content & Support Workflows",
+          "s4": "Structured CRM Synchronization Loops"
+        },
+        "levels": {
+          "expert": "Core Track",
+          "advanced": "Applied"
+        },
+        "tools": {
+          "t1": "n8n.io",
+          "t2": "Make.com",
+          "t3": "HubSpot CRM",
+          "t4": "Zapier",
+          "t5": "Meta API"
+        }
+      },
+      "c2": {
+        "title": "Growth Strategy & Next.js Web Engineering",
+        "desc": "Building accessible, fast-loading web applications with strong technical SEO and clean TypeScript architecture.",
+        "skills": {
+          "s1": "Full-Stack React & Next.js App Router Engineering",
+          "s2": "Technical SEO & Core Web Vitals Optimization",
+          "s3": "Responsive UI Systems & Accessibility Audits",
+          "s4": "Bilingual LTR / RTL Web Architecture"
+        },
+        "levels": {
+          "expert": "Core Track",
+          "advanced": "Applied"
+        },
+        "tools": {
+          "t1": "Next.js (App Router)",
+          "t2": "TypeScript",
+          "t3": "Tailwind CSS",
+          "t4": "CSS Motion & Web Animations",
+          "t5": "Lighthouse Audits"
+        }
+      },
+      "c3": {
+        "title": "Islamic Financial Learning Product Architecture",
+        "desc": "Designing parent-supervised simulated learning ledgers, interactive curricula, and mobile-first family experiences.",
+        "skills": {
+          "s1": "Simulated Learning Ledger Specifications",
+          "s2": "Non-Cash Learning Quest & Progression Systems",
+          "s3": "Mobile-First Family Pilot Testing",
+          "s4": "Parent-Child Role & Approval Flows"
+        },
+        "levels": {
+          "expert": "Core Track",
+          "advanced": "Applied"
+        },
+        "tools": {
+          "t1": "Product Specs",
+          "t2": "Figma Prototyping",
+          "t3": "Islamic Finance Curriculum",
+          "t4": "UX Wireframing"
+        }
+      }
+    }
+  },
+  "contact": {
+    "watermark": "CONTACT",
+    "kicker": "Direct Communication",
+    "heroTitle": "Let's Connect",
+    "heroSub": "Partner with Al Nibras Group on family pilot enrollment, school collaboration, or technical training initiatives.",
+    "panelTitle": "Get in Touch",
+    "panelSub": "Whether you represent a school network, family pilot cohort, or technical advisory group, we welcome transparent dialogue.",
+    "location": "Location",
+    "locationVal": "Lahore, Punjab, Pakistan",
+    "email": "Email Communications",
+    "emailVal": "info@alnibras.pk",
+    "phoneLabel": "Phone",
+    "phoneOptional": "(optional)",
+    "phonePlaceholder": "Optional phone or WhatsApp number",
+    "whatsapp": "Connect via WhatsApp Direct",
+    "hqKicker": "Headquarters & Leadership",
+    "hqTitle": "Al Nibras Group · Lahore",
+    "hqSubtitle": "Pilot-Stage Social Enterprise · English & Urdu",
+    "hqFounder": "Founder: Faizan Gillani",
+    "follow": "Follow Our Progress",
+    "labelName": "Your Name",
+    "labelEmail": "Email Address",
+    "labelAlignment": "Area of Alignment",
+    "labelMessage": "Message Details",
+    "btnSubmit": "Send Message",
+    "btnSending": "Sending...",
+    "btnSendAnother": "Send Another Message",
+    "successTitle": "Message Sent Successfully",
+    "successSub": "Thank you! We'll get back to you within 24 hours.",
+    "optionPartnership": "Partnership",
+    "optionPilot": "Family / Learner Pilot",
+    "optionDonation": "Education Support",
+    "optionGeneral": "General Inquiry",
+    "optionVolunteer": "Volunteer / Mentorship",
+    "placeholderName": "Your full name",
+    "placeholderEmail": "name@email.com",
+    "placeholderMessage": "How can we work together?",
+    "formSubjectSelect": "Select a subject",
+    "errName": "Please enter your full name (at least 2 characters).",
+    "errEmailRequired": "Email address is required.",
+    "errEmailInvalid": "Please enter a valid email address.",
+    "errPhone": "Please enter a valid phone number.",
+    "errSubject": "Please select a subject.",
+    "errMessage": "Please enter a message (at least 10 characters).",
+    "errServer": "Unable to submit your inquiry right now. Please try again.",
+    "errNetwork": "Network error while sending your message. Please try again or email info@alnibras.pk."
+  },
+  "blog": {
+    "watermark": "BRIEFS",
+    "kicker": "Product Briefs & Pilot Updates",
+    "heroTitle": "Product Briefs & Pilot Updates",
+    "heroSub": "Accurate introductory briefs covering Al Nibras Group, the Al Nibras Finance & Academy family pilot, and ANG AI Edu.",
+    "filterAria": "Filter product briefs by track",
+    "catAll": "All Briefs",
+    "catEducation": "Education",
+    "catFinance": "Finance & Academy",
+    "catTech": "ANG AI Edu",
+    "catImpact": "Al Nibras Group",
+    "readMore": "Read Full Brief",
+    "byAuthor": "By",
+    "modalTag": "Product Brief",
+    "modalCloseAria": "Close product brief",
+    "modalInquire": "Inquire about this pilot track",
+    "modalCloseBtn": "Close Brief",
+    "posts": {
+      "p1": {
+        "categoryLabel": "Al Nibras Group",
+        "date": "November 2026",
+        "author": "Faizan Gillani, Founder",
+        "title": "Al Nibras Group Overview: Connecting Education, Financial Literacy & Practical Skills",
+        "description": "An introductory brief on Al Nibras Group's Lahore-based pilot architecture and why NGO education records and commercial product tracks stay strictly separate.",
+        "fullBrief": [
+          "Al Nibras Group is developing a structured, pilot-stage social enterprise ecosystem in Lahore designed to bridge foundational schooling, family financial literacy, and applied digital skills.",
+          "Rather than publishing unverified claims or mixing charitable donations with commercial subscriptions, every track is ring-fenced with clear boundaries: Mustafai School programmes focus on consent-based learning, Al Nibras Finance & Academy serves families as a financial education pilot, and ANG AI Edu provides a separate digital skills LMS track.",
+          "Our guiding principle for the 2026 pilot window is straightforward: prove genuine, repeated value for a small cohort of Pakistani families and learners before expanding scope."
+        ]
+      },
+      "p2": {
+        "categoryLabel": "Finance & Academy",
+        "date": "November 2026",
+        "author": "Al Nibras Group",
+        "title": "Al Nibras Finance & Academy: Inside the Family Pilot & Simulated Learning Ledger",
+        "description": "How our parent-supervised simulated ledger, family goal tracker, and bilingual English/Urdu Islamic finance lessons work without real-money custody.",
+        "fullBrief": [
+          "Al Nibras Finance & Academy is our primary family pilot product—built for parents and children in Pakistan to practice needs vs. wants, budgeting, saving habits, and reviewed Islamic finance fundamentals together.",
+          "During the pilot phase, there is zero real-money custody, stored-value wallet issuance, or payment processing. Every balance is explicitly marked as a simulated learning ledger derived from guardian-approved entries, so families can learn safely without regulatory or financial risk.",
+          "The experience is designed mobile-first in both English and Urdu, with guardian-verified onboarding and clear child-data boundaries."
+        ]
+      },
+      "p3": {
+        "categoryLabel": "ANG AI Edu",
+        "date": "November 2026",
+        "author": "Al Nibras Group",
+        "title": "ANG AI Edu: Focused Digital Skills & AI Learning Track",
+        "description": "An overview of our separate learning management track for students and adults covering structured lessons, deterministic quizzes, and completion standards.",
+        "fullBrief": [
+          "ANG AI Edu operates as a dedicated learning management track separate from the family finance pilot, focused on practical AI literacy, web engineering, and workflow automation skills for students and adult learners.",
+          "Instead of vanity course catalogs or automatic badges, the pilot emphasizes clear lesson progression, persistent resume state, deterministic quizzes with reviewed answer keys, and verifiable completion criteria.",
+          "Learners who advance through core technical tracks can also collaborate in mentored project workflows through the Student Operators Program."
+        ]
+      }
+    }
+  },
+  "sitemap": {
+    "inspectorHint": "Click any node above to inspect its page and section details",
+    "viewingPrefix": "Viewing:",
+    "showingAllPrefix": "Showing all",
+    "showingAllSuffix": "mapped nodes",
+    "selectedTab": "Selected Section",
+    "allTab": "All Mapped Sections",
+    "tablistAria": "Website map view mode",
+    "openPage": "Open Page"
+  }
+}

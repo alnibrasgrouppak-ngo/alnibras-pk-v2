@@ -1,0 +1,6 @@
+{
+  "name": "Al Nibras Group",
+  "description": "Al Nibras Group is a Lahore-based social enterprise ecosystem connecting foundational education, family Islamic financial literacy, and youth technology skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

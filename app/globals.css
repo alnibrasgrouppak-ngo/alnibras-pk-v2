@@ -1,0 +1,411 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Clean Urdu Nastaliq utility class backed by self-hosted next/font/google */
+.font-nastaleeq {
+  font-family: var(--font-urdu-nastaliq), var(--font-urdu-ui), serif;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+/* Safe Urdu typography & RTL rules (never overriding layout heights or paddings) */
+html[lang="ur"] {
+  font-family: var(--font-urdu-ui), "Noto Sans Arabic", system-ui, sans-serif;
+}
+
+html[lang="ur"] body {
+  font-family: var(--font-urdu-ui), "Noto Sans Arabic", system-ui, sans-serif;
+  line-height: 1.85;
+}
+
+html[lang="ur"] .font-heading,
+html[lang="ur"] h1,
+html[lang="ur"] h2,
+html[lang="ur"] h3,
+html[lang="ur"] h4 {
+  font-family: var(--font-urdu-nastaliq), var(--font-urdu-ui), serif;
+  line-height: 2.1;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+html[lang="ur"] p,
+html[lang="ur"] span,
+html[lang="ur"] a,
+html[lang="ur"] button,
+html[lang="ur"] li,
+html[lang="ur"] label,
+html[lang="ur"] input,
+html[lang="ur"] select,
+html[lang="ur"] textarea,
+html[lang="ur"] th,
+html[lang="ur"] td {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+html[lang="ur"] p,
+html[lang="ur"] li {
+  line-height: 1.85;
+}
+
+/* Keep technical numeric/LTR badges clean inside Urdu RTL pages */
+html[lang="ur"] [dir="ltr"],
+html[lang="ur"] .font-mono {
+  font-family: var(--font-jakarta), ui-monospace, SFMono-Regular, monospace;
+  line-height: 1.4;
+}
+
+/* Dark Cosmic Editorial & Architectural Grid Design System */
+:root,
+.dark {
+  --bg-canvas: #050D1A;
+  --bg-canvas-elevated: #091628;
+  --bg-surface: rgba(12, 27, 48, 0.75);
+  --bg-surface-solid: #0C1B30;
+  --bg-subtle: #0A172B;
+  --text-main: #FFFFFF;
+  --text-muted: #CBD5E1;
+  --border-hairline: rgba(255, 255, 255, 0.08);
+  --guide-line: rgba(255, 255, 255, 0.06);
+
+  --accent-sky: #5A9BD5;
+  --accent-sky-hover: #70AEE3;
+  --accent-gold: #E8B84B;
+  --accent-coral: #E04F5F;
+
+  --color-primary-dark: #050D1A;
+  --color-card-dark: #0C1B30;
+  --color-text-light: #FFFFFF;
+  --color-text-dark: #050D1A;
+  --color-border-gold: rgba(232, 184, 75, 0.32);
+  --color-bg-light: #0C1B30;
+
+  --color-accent-gold: #E8B84B;
+  --color-brand-text-gold: #E8B84B;
+  --color-brand-text-bone: #FFFFFF;
+  --color-brand-accent-inspire: #5A9BD5;
+
+  --background: #050D1A;
+  --foreground: #FFFFFF;
+}
+
+@theme {
+  --color-primary-dark: var(--color-primary-dark);
+  --color-accent-gold: var(--color-accent-gold);
+  --color-brand-text-gold: var(--color-brand-text-gold);
+  --color-brand-text-bone: var(--color-brand-text-bone);
+  --color-brand-accent-inspire: var(--color-brand-accent-inspire);
+
+  --color-text-dark: var(--color-text-dark);
+  --color-text-light: var(--color-text-light);
+  --color-border-gold: var(--color-border-gold);
+  --color-card-dark: var(--color-card-dark);
+  --color-bg-light: var(--color-bg-light);
+
+  --font-heading: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
+  --font-body: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-urdu: var(--font-urdu-nastaliq), var(--font-urdu-ui), serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  background-image:
+    radial-gradient(ellipse 70% 50% at 50% 0%, rgba(18, 56, 98, 0.38), transparent 65%),
+    radial-gradient(ellipse 50% 40% at 85% 30%, rgba(224, 79, 95, 0.08), transparent 60%),
+    radial-gradient(ellipse 45% 40% at 15% 75%, rgba(232, 184, 75, 0.07), transparent 60%);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+a,
+button,
+[role="button"],
+input,
+select,
+textarea {
+  touch-action: manipulation;
+}
+
+.touch-scroll-x {
+  -webkit-overflow-scrolling: touch;
+}
+
+.bg-primary-dark {
+  background-color: var(--bg-canvas);
+}
+
+/* Headline balance */
+h1, h2, h3 {
+  text-wrap: balance;
+}
+
+/* WCAG 2.2 accessible keyboard focus rings */
+:focus-visible {
+  outline: 2px solid var(--accent-sky);
+  outline-offset: 2px;
+}
+
+/* Translucent Dark Slate-Navy Cosmic Surface */
+.cosmic-surface,
+.glass-panel {
+  background-color: rgba(12, 27, 48, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cosmic-surface:hover,
+.glass-panel:hover {
+  border-color: rgba(90, 155, 213, 0.38);
+}
+
+/* Cosmic Glass Navbar — High-opacity backdrop to eliminate bleed-through */
+.glass-nav {
+  background-color: rgba(5, 13, 26, 0.95);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Architectural 1px Geometric Hairline Grid */
+.cosmic-grid-bg,
+.swiss-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* Atmospheric Nebula Glow Utilities */
+.cosmic-nebula-hero {
+  background:
+    radial-gradient(circle at 50% 42%, rgba(28, 78, 128, 0.42) 0%, rgba(9, 22, 40, 0.65) 38%, rgba(5, 13, 26, 0.98) 72%),
+    radial-gradient(circle at 64% 34%, rgba(224, 79, 95, 0.14) 0%, transparent 40%),
+    radial-gradient(circle at 36% 52%, rgba(232, 184, 75, 0.11) 0%, transparent 42%);
+}
+
+.cosmic-editorial-art {
+  background:
+    radial-gradient(circle at 28% 24%, rgba(232, 184, 75, 0.85) 0%, rgba(224, 79, 95, 0.72) 38%, rgba(16, 40, 74, 0.92) 78%, #071224 100%);
+}
+
+/* Sharp Rectangular Sky-Blue Primary CTA */
+.cosmic-cta {
+  background-color: #5A9BD5;
+  color: #050D1A;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  border-radius: 0px;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+html[lang="ur"] .cosmic-cta {
+  font-family: var(--font-urdu-ui), "Noto Sans Arabic", sans-serif;
+  font-weight: 700;
+}
+
+.cosmic-cta:hover {
+  background-color: #72AFE4;
+}
+
+/* Sharp Rectangular Hairline Secondary Button */
+.cosmic-btn-outline {
+  background-color: transparent;
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  border-radius: 0px;
+  transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+}
+
+html[lang="ur"] .cosmic-btn-outline {
+  font-family: var(--font-urdu-ui), "Noto Sans Arabic", sans-serif;
+  font-weight: 600;
+}
+
+.cosmic-btn-outline:hover {
+  border-color: #5A9BD5;
+  color: #5A9BD5;
+  background-color: rgba(90, 155, 213, 0.08);
+}
+
+/* Multi-tone vertical editorial line (coral -> gold -> sky blue) */
+.cosmic-accent-rail {
+  background: linear-gradient(180deg, #E04F5F 0%, #E8B84B 50%, #5A9BD5 100%);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050D1A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(90, 155, 213, 0.3);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5A9BD5;
+}
+
+/* Skip to content link */
+.skip-link {
+  position: absolute;
+  top: -9999px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #5A9BD5;
+  color: #050D1A;
+  padding: 0.75rem 1.5rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  z-index: 9999;
+  transition: top 150ms ease;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Lightweight GPU-accelerated atmospheric & reveal animations (transform & opacity only) */
+@keyframes cosmic-orb-drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.92;
+  }
+  50% {
+    transform: translate3d(0, -8px, 0) scale(1.035);
+    opacity: 1;
+  }
+}
+
+@keyframes cosmic-ring-slow {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes cosmic-scroll-pulse {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.65;
+  }
+  50% {
+    transform: translate3d(0, 5px, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes cosmic-fade-up {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 12px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes cosmic-draw-y {
+  0% {
+    opacity: 0.7;
+    transform: scaleY(0.35);
+  }
+  100% {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+@keyframes cosmic-draw-x {
+  0% {
+    opacity: 0.7;
+    transform: scaleX(0.35);
+  }
+  100% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+.cosmic-orb-drift {
+  animation: cosmic-orb-drift 18s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.cosmic-ring-slow {
+  animation: cosmic-ring-slow 95s linear infinite;
+  will-change: transform;
+}
+
+.cosmic-scroll-pulse {
+  animation: cosmic-scroll-pulse 2.4s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.cosmic-enter {
+  opacity: 1;
+  animation: cosmic-fade-up 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.cosmic-draw-y {
+  opacity: 1;
+  transform-origin: top center;
+  animation: cosmic-draw-y 650ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.cosmic-draw-x {
+  opacity: 1;
+  transform-origin: center center;
+  animation: cosmic-draw-x 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-delay: -1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+
+  .cosmic-orb-drift,
+  .cosmic-ring-slow,
+  .cosmic-scroll-pulse,
+  .cosmic-enter,
+  .cosmic-draw-y,
+  .cosmic-draw-x {
+    animation: none !important;
+    will-change: auto;
+  }
+}
