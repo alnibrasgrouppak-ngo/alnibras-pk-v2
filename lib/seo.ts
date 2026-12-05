@@ -163,9 +163,30 @@ export function getPublicUrls(page: PublicPageKey) {
   };
 }
 
+const PLACEHOLDER_VERIFICATION_TOKENS = new Set([
+  "google-search-console-verification-token",
+  "0123456789ABCDEF0123456789ABCDEF",
+  "your-google-site-verification-code",
+  "your-bing-verification-code",
+]);
+
+function normalizeVerificationToken(
+  value: string | undefined
+): string | undefined {
+  const token = value?.trim();
+  if (!token || PLACEHOLDER_VERIFICATION_TOKENS.has(token)) {
+    return undefined;
+  }
+  return token;
+}
+
 function buildSearchVerification(): Metadata["verification"] | undefined {
-  const googleToken = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
-  const bingToken = process.env.NEXT_PUBLIC_BING_VERIFICATION?.trim();
+  const googleToken = normalizeVerificationToken(
+    process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+  );
+  const bingToken = normalizeVerificationToken(
+    process.env.NEXT_PUBLIC_BING_VERIFICATION
+  );
 
   if (!googleToken && !bingToken) {
     return undefined;
